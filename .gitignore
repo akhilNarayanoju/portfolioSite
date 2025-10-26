@@ -1,0 +1,27 @@
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary Files
+*.tmp
+*.temp
+*.log
+
+# Personal Files (you may want to add your actual resume later)
+# resume.pdf
+
+# Node modules (if you add any build tools later)
+node_modules/
+package-lock.json
+
+# Build directories (if you add any build process)
+dist/
+build/
