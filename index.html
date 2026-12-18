@@ -768,8 +768,13 @@ footer{padding:56px 0 48px;border-top:1px solid var(--line);position:relative}
          <input id="f-email" name="email" type="email" placeholder=" " autocomplete="email" required aria-describedby="e-email"> <label for="f-email">Email</label> <span class="err-msg" id="e-email"></span>
         </div>
        </div>
-       <div class="field">
+       <div class="form-row">
+        <div class="field">
+         <input id="f-phone" name="phone" type="tel" placeholder=" " autocomplete="tel" inputmode="tel" aria-describedby="e-phone"> <label for="f-phone">Phone (optional)</label> <span class="err-msg" id="e-phone"></span>
+        </div>
+        <div class="field">
         <input id="f-subject" name="subject" type="text" placeholder=" " required aria-describedby="e-subject"> <label for="f-subject">Subject</label> <span class="err-msg" id="e-subject"></span>
+       </div>
        </div>
        <div class="field">
         <textarea id="f-message" name="message" placeholder=" " required aria-describedby="e-message"></textarea> <label for="f-message">Message</label> <span class="err-msg" id="e-message"></span>
@@ -1389,6 +1394,7 @@ footer{padding:56px 0 48px;border-top:1px solid var(--line);position:relative}
   const RULES = {
     name: (v) => (v.trim() ? "" : "Please enter your name."),
     email: (v) => (!v.trim() ? "Please enter your email." : /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v.trim()) ? "" : "Please enter a valid email address."),
+    phone: (v) => (!v.trim() || /^\+?[0-9\s\-()]{7,20}$/.test(v.trim()) && v.replace(/\D/g, "").length >= 7 ? "" : "Please enter a valid phone number, or leave it empty."),
     subject: (v) => (v.trim() ? "" : "Please add a subject."),
     message: (v) => (v.trim() ? "" : "Please write a message.")
   };
@@ -1443,6 +1449,7 @@ footer{padding:56px 0 48px;border-top:1px solid var(--line);position:relative}
       from_name: form.name.value.trim(),
       from_email: form.email.value.trim(),
       subject: form.subject.value.trim(),
+      phone: form.phone.value.trim() || "Not provided",
       message: form.message.value.trim()
     };
     // Same values under the names EmailJS's default "Contact Us" template uses
@@ -1453,7 +1460,7 @@ footer{padding:56px 0 48px;border-top:1px solid var(--line);position:relative}
     // Until EmailJS keys are set, open the visitor's email app with the message filled in
     const keysMissing = [EMAILJS_PUBLIC_KEY, EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID].some((k) => !k || k.indexOf("YOUR_") === 0);
     if (keysMissing || !window.emailjs) {
-      const body = "Name: " + data.from_name + "\nEmail: " + data.from_email + "\n\n" + data.message;
+      const body = "Name: " + data.from_name + "\nEmail: " + data.from_email + "\nPhone: " + data.phone + "\n\n" + data.message;
       window.location.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(data.subject) + "&body=" + encodeURIComponent(body);
       form.reset();
       showToast("Opening your email app to send the message...");
