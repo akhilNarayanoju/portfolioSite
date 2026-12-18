@@ -1,358 +1,277 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Akhil Narayanoju - Angular / Frontend Developer with 2+ years of experience">
-    <title>Akhil Narayanoju | Angular / UI Developer</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-</head>
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Akhil Narayanoju — Full Stack Developer</title>
+  <meta name="description" content="Akhil Narayanoju, Full Stack Developer (Angular, React, Node.js, TypeScript) with 3.5+ years of experience. Hyderabad, India.">
+  <meta property="og:title" content="Akhil Narayanoju — Full Stack Developer">
+  <meta property="og:description" content="Angular · React · Node.js · TypeScript. Real-time web apps and enterprise UIs.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&amp;family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+ </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar" id="navbar">
-        <div class="container">
-            <div class="nav-brand">Akhil Narayanoju</div>
-            <button class="nav-toggle" id="navToggle">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-            <ul class="nav-menu" id="navMenu">
-                <li><a href="#home" class="nav-link">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#skills" class="nav-link">Skills</a></li>
-                <li><a href="#projects" class="nav-link">Projects</a></li>
-                <li><a href="#experience" class="nav-link">Experience</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
-            </ul>
-        </div>
-    </nav>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+  <div class="atmos" aria-hidden="true">
+   <div class="blob b1"></div>
+   <div class="blob b2"></div>
+   <div class="blob b3"></div>
+   <div class="grid"></div>
+   <div class="dots"></div>
+  </div>
+  <div class="noise" aria-hidden="true"></div>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <div class="hero-image-container">
-                <img src="profile.svg" alt="Akhil Narayanoju" class="hero-image">
-            </div>
-            <h1 class="hero-name">Akhil Narayanoju</h1>
-            <p class="hero-title">Angular / UI Developer</p>
-            <p class="hero-subtitle">Building responsive and dynamic web applications</p>
-            <div class="hero-cta">
-                <a href="#contact" class="btn btn-primary">Get In Touch</a>
-                <a href="#projects" class="btn btn-secondary">View My Work</a>
-            </div>
-            <div class="social-links">
-                <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-                    <i class="fab fa-github"></i>
-                </a>
-                <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-                <a href="mailto:your.email@example.com" aria-label="Email">
-                    <i class="fas fa-envelope"></i>
-                </a>
-            </div>
-        </div>
-    </section>
+  <header class="nav" id="nav">
+   <a href="#top" class="brand"><span class="mark">AN</span><span>Akhil Narayanoju</span></a>
+   <nav class="nav-links">
+    <a href="#about">About</a> <a href="#projects">Projects</a> <a href="#experience">Experience</a> <a href="#contact">Contact</a>
+   </nav>
+   <a href="#contact" class="btn btn-primary nav-cta magnetic">Let's talk</a>
+   <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><div><span></span><span></span></div></button>
+  </header>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <p>Hello! I'm Akhil Narayanoju, a passionate Frontend Developer with over 2 years of experience specializing in building responsive and dynamic web applications.</p>
-                    <p>My expertise lies in Angular development, where I create intuitive user interfaces and seamless user experiences. I have a strong foundation in modern web technologies and a proven track record of delivering high-quality solutions.</p>
-                    <p>I thrive in collaborative environments and am committed to writing clean, maintainable code. Whether it's developing new features, optimizing performance, or solving complex problems, I approach every project with enthusiasm and attention to detail.</p>
-                    <p>Beyond coding, I'm constantly learning and staying updated with the latest industry trends and best practices to ensure I deliver cutting-edge solutions.</p>
-                </div>
-                <div class="about-stats">
-                    <div class="stat-card">
-                        <div class="stat-number">2+</div>
-                        <div class="stat-label">Years Experience</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-number">10+</div>
-                        <div class="stat-label">Technologies</div>
-                    </div>
-                    <div class="stat-card">
-                        <div class="stat-number">Multiple</div>
-                        <div class="stat-label">Projects Delivered</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+  <main>
+   <!-- HERO -->
+   <section class="hero" id="top">
+    <div>
+     <div class="badge reveal"><span class="live-dot"></span>Available for Full Stack roles</div>
+     <h1 class="hero-title" id="heroTitle">I build fast, <span class="grad">real-time</span> web apps.</h1>
+     <p class="sub reveal d2"><b>Angular</b> · <b>React</b> · <b>Node.js</b> · <b>TypeScript</b></p>
+     <p class="hero-sub-name reveal d2">Akhil Narayanoju, Full Stack Developer · Hyderabad, India</p>
+     <div class="ctas reveal d3">
+      <a href="#projects" class="btn btn-primary magnetic">View Projects <span aria-hidden="true">→</span></a>
+      <a href="resume.pdf" class="btn btn-ghost magnetic" download="Akhil_Narayanoju_Full_Stack_Developer.pdf">Download Resume</a>
+     </div>
+    </div>
+    <div class="stage reveal d2" aria-label="Code editor with orbiting tech stack">
+     <div class="stage-glow"></div>
+     <div class="ring" aria-hidden="true">
+      <div class="orb" style="--a:0deg"><div class="chip" style="--c:#F43F5E;--glow:#F43F5E"><i></i>Angular</div></div>
+      <div class="orb" style="--a:72deg"><div class="chip" style="--c:#22D3EE;--glow:#22D3EE"><i></i>React</div></div>
+      <div class="orb" style="--a:144deg"><div class="chip" style="--c:#34D399;--glow:#34D399"><i></i>Node.js</div></div>
+      <div class="orb" style="--a:216deg"><div class="chip" style="--c:#4ADE80;--glow:#4ADE80"><i></i>MongoDB</div></div>
+      <div class="orb" style="--a:288deg"><div class="chip" style="--c:#60A5FA;--glow:#60A5FA"><i></i>PostgreSQL</div></div>
+     </div>
+     <div class="editor">
+      <div class="ed-top">
+       <i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i> <span class="ed-tab"><em>ts</em> server.ts</span> <span class="ed-status">live</span>
+      </div>
+      <pre class="code" id="code"><span class="ln">1</span><span class="c">// PollPulse: live polls over WebSockets</span>
+<span class="ln">2</span><span class="k">import</span> express <span class="k">from</span> <span class="s">"express"</span>;
+<span class="ln">3</span><span class="k">import</span> { createServer } <span class="k">from</span> <span class="s">"http"</span>;
+<span class="ln">4</span><span class="k">import</span> { Server } <span class="k">from</span> <span class="s">"socket.io"</span>;
+<span class="ln">5</span>
+<span class="ln">6</span><span class="k">const</span> app = <span class="f">express</span>();
+<span class="ln">7</span><span class="k">const</span> http = <span class="f">createServer</span>(app);
+<span class="ln">8</span><span class="k">const</span> io = <span class="k">new</span> <span class="f">Server</span>(http);
+<span class="ln">9</span>
+<span class="ln">10</span>io.<span class="f">on</span>(<span class="s">"connection"</span>, (socket) =&gt; {
+<span class="ln">11</span>  socket.<span class="f">on</span>(<span class="s">"vote"</span>, <span class="k">async</span> (pollId: <span class="t">string</span>) =&gt; {
+<span class="ln">12</span>    <span class="k">const</span> tally = <span class="k">await</span> <span class="f">recordVote</span>(pollId, socket.id);
+<span class="ln">13</span>    io.<span class="f">to</span>(pollId).<span class="f">emit</span>(<span class="s">"results"</span>, tally); <span class="c">// per-poll room</span>
+<span class="ln">14</span>  });
+<span class="ln">15</span>});
+<span class="ln">16</span>
+<span class="ln">17</span>app.<span class="f">get</span>(<span class="s">"/health"</span>, (_req, res) =&gt; res.<span class="f">json</span>({ ok: <span class="n">true</span> }));
+<span class="ln">18</span>http.<span class="f">listen</span>(<span class="n">3000</span>, () =&gt; console.<span class="f">log</span>(<span class="s">"✓ live on :3000"</span>));</pre>
+      <div class="ed-foot"><span><b>socket.io</b> 4.x</span><span>Express</span><span>PostgreSQL</span><span style="margin-left:auto">UTF-8 · LF</span></div>
+     </div>
+    </div>
+    <a href="#marquee" class="scroll" aria-label="Scroll down"><span class="mouse"></span>Scroll</a>
+   </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <div class="container">
-            <h2 class="section-title">Skills & Technologies</h2>
-            <div class="skills-grid">
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        <i class="fab fa-angular"></i>
-                    </div>
-                    <h3>Angular</h3>
-                    <p>Expert in building scalable applications</p>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        <i class="fab fa-js"></i>
-                    </div>
-                    <h3>TypeScript</h3>
-                    <p>Strong typed JavaScript development</p>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        <i class="fab fa-js-square"></i>
-                    </div>
-                    <h3>JavaScript</h3>
-                    <p>Modern ES6+ development</p>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        <i class="fab fa-html5"></i>
-                    </div>
-                    <h3>HTML5</h3>
-                    <p>Semantic and accessible markup</p>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        <i class="fab fa-css3-alt"></i>
-                    </div>
-                    <h3>CSS3</h3>
-                    <p>Modern styling and animations</p>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        <i class="fab fa-bootstrap"></i>
-                    </div>
-                    <h3>Bootstrap</h3>
-                    <p>Responsive framework expertise</p>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        <i class="fas fa-table"></i>
-                    </div>
-                    <h3>Kendo UI</h3>
-                    <p>Advanced UI components</p>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        <i class="fab fa-salesforce"></i>
-                    </div>
-                    <h3>Salesforce CPQ</h3>
-                    <p>Configuration and customization</p>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        <i class="fas fa-code"></i>
-                    </div>
-                    <h3>Apex</h3>
-                    <p>Salesforce backend development</p>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        <i class="fas fa-bolt"></i>
-                    </div>
-                    <h3>LWC</h3>
-                    <p>Lightning Web Components</p>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        <i class="fab fa-git-alt"></i>
-                    </div>
-                    <h3>Git</h3>
-                    <p>Version control mastery</p>
-                </div>
-                <div class="skill-card">
-                    <div class="skill-icon">
-                        <i class="fab fa-bitbucket"></i>
-                    </div>
-                    <h3>Bitbucket</h3>
-                    <p>Collaboration and CI/CD</p>
-                </div>
-            </div>
-        </div>
-    </section>
+   <!-- MARQUEE -->
+   <div class="strip" id="marquee" aria-label="Technologies">
+    <div class="track">
+     <div class="group">
+      <span class="logo" style="--c:#F43F5E"><i></i>Angular</span><span class="logo" style="--c:#22D3EE"><i></i>React</span><span class="logo" style="--c:#34D399"><i></i>Node.js</span><span class="logo" style="--c:#3178C6"><i></i>TypeScript</span><span class="logo" style="--c:#A3A3A3"><i></i>Express</span><span class="logo" style="--c:#E5E7EB"><i></i>Socket.io</span><span class="logo" style="--c:#4ADE80"><i></i>MongoDB</span><span class="logo" style="--c:#60A5FA"><i></i>PostgreSQL</span><span class="logo" style="--c:#FB923C"><i></i>Kendo UI</span><span class="logo" style="--c:#F472B6"><i></i>n8n</span><span class="logo" style="--c:#A855F7"><i></i>Claude Code</span>
+     </div>
+     <div class="group" aria-hidden="true">
+      <span class="logo" style="--c:#F43F5E"><i></i>Angular</span><span class="logo" style="--c:#22D3EE"><i></i>React</span><span class="logo" style="--c:#34D399"><i></i>Node.js</span><span class="logo" style="--c:#3178C6"><i></i>TypeScript</span><span class="logo" style="--c:#A3A3A3"><i></i>Express</span><span class="logo" style="--c:#E5E7EB"><i></i>Socket.io</span><span class="logo" style="--c:#4ADE80"><i></i>MongoDB</span><span class="logo" style="--c:#60A5FA"><i></i>PostgreSQL</span><span class="logo" style="--c:#FB923C"><i></i>Kendo UI</span><span class="logo" style="--c:#F472B6"><i></i>n8n</span><span class="logo" style="--c:#A855F7"><i></i>Claude Code</span>
+     </div>
+    </div>
+   </div>
 
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2 class="section-title">Featured Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="https://via.placeholder.com/600x400/4A90E2/ffffff?text=Scalefluidly.com" alt="Scalefluidly.com">
-                        <div class="project-overlay">
-                            <a href="https://scalefluidly.com" target="_blank" rel="noopener noreferrer" class="project-link">
-                                <i class="fas fa-external-link-alt"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Scalefluidly.com</h3>
-                        <p>Developed a comprehensive web platform with responsive design and dynamic features. Implemented modern UI/UX principles to create an engaging user experience.</p>
-                        <div class="project-tags">
-                            <span class="tag">Angular</span>
-                            <span class="tag">TypeScript</span>
-                            <span class="tag">Bootstrap</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="https://via.placeholder.com/600x400/6C63FF/ffffff?text=Company+Website" alt="Company Website">
-                        <div class="project-overlay">
-                            <div class="project-link">
-                                <i class="fas fa-eye"></i>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Company Website Design</h3>
-                        <p>Designed and implemented a professional company website with focus on performance, accessibility, and user engagement. Integrated modern design patterns and best practices.</p>
-                        <div class="project-tags">
-                            <span class="tag">HTML5</span>
-                            <span class="tag">CSS3</span>
-                            <span class="tag">JavaScript</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="https://via.placeholder.com/600x400/50C878/ffffff?text=Salesforce+Solutions" alt="Salesforce Solutions">
-                        <div class="project-overlay">
-                            <div class="project-link">
-                                <i class="fas fa-eye"></i>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Salesforce Solutions</h3>
-                        <p>Built custom Salesforce applications using Lightning Web Components and Apex. Developed CPQ configurations for streamlined business processes.</p>
-                        <div class="project-tags">
-                            <span class="tag">LWC</span>
-                            <span class="tag">Apex</span>
-                            <span class="tag">Salesforce CPQ</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+   <!-- ABOUT / BENTO -->
+   <section class="section" id="about">
+    <div class="section-head reveal">
+     <div class="eyebrow">About</div>
+     <h2 class="title">Full stack, <span class="grad">end to end.</span></h2>
+    </div>
+    <div class="bento">
+     <div class="glass t-intro reveal tilt">
+      <p class="big">I'm Akhil, a <strong>Full Stack Developer</strong> with 3.5+ years building enterprise web apps with Angular, React and Kendo UI, and <span class="hl">real-time</span> backends with Node.js, Express, Socket.io and PostgreSQL.</p>
+      <div class="skills">
+       <span class="pill">Angular</span><span class="pill">React</span><span class="pill">TypeScript</span><span class="pill">Node.js</span><span class="pill">Express</span><span class="pill">Socket.io</span><span class="pill">MongoDB</span><span class="pill">PostgreSQL</span><span class="pill">JWT</span><span class="pill">Keycloak</span><span class="pill">Docker</span><span class="pill">n8n</span>
+      </div>
+     </div>
+     <div class="glass t-stat1 reveal d1 tilt">
+      <div class="stat-num grad"><span class="count" data-to="3.5" data-dec="1">0</span>+</div>
+      <div class="stat-label">years building production web applications</div>
+     </div>
+     <div class="glass t-stat2 reveal d2 tilt">
+      <div class="stat-num grad"><span class="count" data-to="15">0</span>+</div>
+      <div class="stat-label">REST APIs integrated across 5+ enterprise modules</div>
+     </div>
+     <div class="glass t-term reveal">
+      <div class="ed-top"><i style="background:#FF5F57"></i><i style="background:#FEBC2E"></i><i style="background:#28C840"></i> <span class="ed-tab">zsh · ~/pollpulse</span></div>
+      <div class="term" id="term">
+       <div><span class="p">~/pollpulse</span> $ npm run build</div>
+       <div class="hot">&gt; tsc &amp;&amp; ng build</div>
+       <div>› compiling server and client</div>
+       <div>› bundling for Netlify + Render</div>
+       <div class="ok">npm run build ✓</div>
+       <div><span class="p">~/pollpulse</span> $ <span class="caret"></span></div>
+      </div>
+     </div>
+     <div class="glass t-now reveal d1 tilt">
+      <div class="glow"></div>
+      <div>
+       <div class="now-row"><span class="pulse"></span>Currently · Associate Engineer</div>
+       <div class="now-company">at CommerceCx</div>
+      </div>
+      <p style="color:var(--muted);font-size:15px;max-width:360px;position:relative">Building the ScaleFluidly RevOps platform: CPQ, Pricing and Product Management in Angular, React and Kendo UI, plus Node.js/Express services on MongoDB.</p>
+     </div>
+    </div>
+   </section>
 
-    <!-- Experience Section -->
-    <section id="experience" class="experience">
-        <div class="container">
-            <h2 class="section-title">Professional Experience</h2>
-            <div class="experience-content">
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <h3>Frontend Developer</h3>
-                            <p class="timeline-company">Current Position</p>
-                            <p class="timeline-period">2+ Years</p>
-                            <ul class="timeline-details">
-                                <li>Developed and maintained multiple Angular applications with focus on performance and user experience</li>
-                                <li>Implemented responsive designs using modern CSS frameworks and custom solutions</li>
-                                <li>Collaborated with cross-functional teams to deliver high-quality web applications</li>
-                                <li>Worked with Kendo UI components to create rich, interactive user interfaces</li>
-                                <li>Utilized Git and Bitbucket for version control and code collaboration</li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div class="timeline-item">
-                        <div class="timeline-marker"></div>
-                        <div class="timeline-content">
-                            <h3>Salesforce Developer</h3>
-                            <p class="timeline-company">Specialized Experience</p>
-                            <p class="timeline-period">Part of Professional Journey</p>
-                            <ul class="timeline-details">
-                                <li>Developed custom Lightning Web Components for enhanced user experiences</li>
-                                <li>Implemented Salesforce CPQ configurations for business process automation</li>
-                                <li>Created Apex classes and triggers for backend logic</li>
-                                <li>Integrated Salesforce with external systems using REST APIs</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                <div class="resume-download">
-                    <a href="resume.pdf" class="btn btn-primary" download>
-                        <i class="fas fa-download"></i> Download Resume
-                    </a>
-                </div>
-            </div>
+   <!-- PROJECTS -->
+   <section class="section" id="projects" style="padding-top:40px">
+    <div class="section-head reveal">
+     <div class="eyebrow">Featured Projects</div>
+     <h2 class="title">Things I've <span class="grad">shipped.</span></h2>
+    </div>
+    <div class="projects">
+     <article class="project reveal">
+      <div class="p-text">
+       <div class="p-idx">01 / Real-time</div>
+       <h3 class="p-name">PollPulse</h3>
+       <p class="p-pitch">A live polling platform: share a poll by link or QR code and watch results update the moment each vote lands, with live chat and an upvoted Q&amp;A.</p>
+       <div class="p-pills"><span class="pill">Angular</span><span class="pill">Express.js</span><span class="pill">Socket.io</span><span class="pill">PostgreSQL</span><span class="pill">JWT</span></div>
+       <a href="https://github.com/akhilNarayanoju/PollPulse" target="_blank" rel="noopener noreferrer" class="p-link">GitHub →</a>
+      </div>
+      <div class="p-media browser tilt">
+       <div class="b-bar"><i></i><i></i><i></i><span class="b-url">pollpulse / poll</span></div>
+       <div class="b-screen">
+        <div class="pp-meta"><span class="pp-q">Where should we go for the team dinner?</span></div>
+        <div class="pp-meta" style="margin-top:-8px;margin-bottom:24px"><span class="live" id="pollLive">Live · 132 votes</span></div>
+        <div class="bars" id="pollBars">
+         <div class="bar-row"><span>Biryani House</span><div class="track-b"><i style="--w:42%"></i></div><b>42%</b></div>
+         <div class="bar-row"><span>Rooftop Thali</span><div class="track-b"><i style="--w:27%"></i></div><b>27%</b></div>
+         <div class="bar-row"><span>Dosa &amp; Chai</span><div class="track-b"><i style="--w:19%"></i></div><b>19%</b></div>
+         <div class="bar-row"><span>Pizza Lane</span><div class="track-b"><i style="--w:12%"></i></div><b>12%</b></div>
         </div>
-    </section>
+        <div class="pp-foot"><span>Updated just now</span><span>One vote per person</span><span>Socket.io rooms</span></div>
+       </div>
+      </div>
+     </article>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <h3>Let's Connect</h3>
-                    <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of your vision.</p>
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <i class="fas fa-envelope"></i>
-                            <a href="mailto:your.email@example.com">your.email@example.com</a>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-phone"></i>
-                            <span>+1 (XXX) XXX-XXXX</span>
-                        </div>
-                        <div class="contact-item">
-                            <i class="fas fa-map-marker-alt"></i>
-                            <span>Your Location</span>
-                        </div>
-                    </div>
-                    <div class="social-links-contact">
-                        <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-                            <i class="fab fa-linkedin"></i>
-                        </a>
-                        <a href="https://twitter.com/yourusername" target="_blank" rel="noopener noreferrer" aria-label="Twitter">
-                            <i class="fab fa-twitter"></i>
-                        </a>
-                    </div>
-                </div>
-                <div class="contact-form-container">
-                    <form id="contactForm" class="contact-form">
-                        <div class="form-group">
-                            <input type="text" id="name" name="name" placeholder="Your Name" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" id="email" name="email" placeholder="Your Email" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="text" id="subject" name="subject" placeholder="Subject" required>
-                        </div>
-                        <div class="form-group">
-                            <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary">Send Message</button>
-                    </form>
-                    <div id="formMessage" class="form-message"></div>
-                </div>
-            </div>
+     <article class="project flip reveal">
+      <div class="p-text">
+       <div class="p-idx">02 / AI · Built at CommerceCx</div>
+       <h3 class="p-name">LuxyRide</h3>
+       <p class="p-pitch">An AI chat interface built end to end: React 18 and TypeScript on the front, an n8n workflow behind it that answers with structured JSON, shown as clean, readable data.</p>
+       <div class="p-pills"><span class="pill">React 18</span><span class="pill">TypeScript</span><span class="pill">n8n</span><span class="pill">Zustand</span></div>
+       <span class="p-note">Work project · code is private</span>
+      </div>
+      <div class="p-media browser tilt">
+       <div class="b-bar"><i></i><i></i><i></i><span class="b-url">luxyride / chat</span></div>
+       <div class="b-screen">
+        <div class="chat" id="luxChat">
+         <div class="bub me">How many items are active right now?</div>
+         <div class="bub ai"><span class="lbl">LUXYRIDE AI</span>Here's the latest:
+          <div class="kv"><span>Total items</span><span>25</span><span>Status</span><span>Active</span><span>Last updated</span><span>2 hours ago</span></div>
+         </div>
+         <div class="chips-row"><span>{ } Show raw JSON</span><span>Ask a follow-up</span></div>
+         <div class="bub ai" style="padding:10px 16px"><span class="dots"><i></i><i></i><i></i></span></div>
         </div>
-    </section>
+        <div class="input">Ask anything…<span class="send">↑</span></div>
+       </div>
+      </div>
+     </article>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2024 Akhil Narayanoju. All rights reserved.</p>
-            <p>Built with HTML, CSS, and JavaScript</p>
+     <article class="project reveal">
+      <div class="p-text">
+       <div class="p-idx">03 / Gemini</div>
+       <h3 class="p-name">AI Chatbot</h3>
+       <p class="p-pitch">A Google Gemini-powered chatbot built in Angular, with chat history and RxJS state management.</p>
+       <div class="p-pills"><span class="pill">Angular</span><span class="pill">Gemini API</span><span class="pill">RxJS</span></div>
+      </div>
+      <div class="p-media browser tilt">
+       <div class="b-bar"><i></i><i></i><i></i><span class="b-url">chatbot / new</span></div>
+       <div class="b-screen">
+        <div class="chat">
+         <div class="bub me">Explain RxJS switchMap in one line.</div>
+         <div class="bub ai"><span class="lbl">GEMINI</span><span id="gemType" data-text="It maps each value to a new observable and cancels the previous one, so only the latest request wins."></span></div>
+         <div class="chips-row"><span>Show an example</span><span>Compare with mergeMap</span></div>
         </div>
-    </footer>
+        <div class="input">Ask anything…<span class="send">↑</span></div>
+       </div>
+      </div>
+     </article>
+    </div>
+   </section>
 
-    <script src="script.js"></script>
-</body>
+   <!-- EXPERIENCE -->
+   <section class="section" id="experience" style="padding-top:60px">
+    <div class="section-head reveal">
+     <div class="eyebrow">Experience</div>
+     <h2 class="title">Where I've <span class="grad">built.</span></h2>
+    </div>
+    <div class="timeline" id="timeline">
+     <div class="tl-item now reveal">
+      <div class="tl-date">Jun 2023 — Present</div>
+      <h3 class="tl-role">Associate Engineer</h3>
+      <div class="tl-org">CommerceCx IT Pvt Ltd · Hyderabad, India</div>
+      <ul class="tl-list">
+       <li>Developed CPQ, Pricing, Product Management, Administration and Customer Self-Service features in Angular, React, TypeScript and Kendo UI.</li>
+       <li>Worked on a Node.js/Express (TypeScript) MCP server exposing CPQ features as AI tools, secured with Keycloak OAuth 2.1 and JWT.</li>
+       <li>Built reusable Angular components and shared UI library modules adopted across 5+ enterprise modules.</li>
+       <li>Integrated 15+ REST APIs and worked on Node.js/Express services backed by MongoDB.</li>
+       <li>Built a Liquid.js template manager, Kendo UI data grids and role-based UI access control.</li>
+       <li>Participated in upgrading the Angular application from v20 to v22.</li>
+       <li>Built LuxyRide, migrated static HTML sites to Angular, and built Webflow pages and n8n workflows.</li>
+      </ul>
+     </div>
+     <div class="tl-item reveal d1">
+      <div class="tl-date">2022</div>
+      <h3 class="tl-role">B.Tech, Computer Science</h3>
+      <div class="tl-org">Narsimha Reddy Engineering College · Hyderabad</div>
+      <p class="tl-body">Certifications: Angular (Coursera) · Google AI Essentials (Coursera)</p>
+     </div>
+    </div>
+   </section>
+
+   <!-- CTA -->
+   <section class="cta" id="contact">
+    <div class="cta-glow"></div>
+    <div class="eyebrow reveal">Contact</div>
+    <h2 class="reveal d1" style="margin-top:22px">Let's build <span class="grad">something.</span></h2>
+    <p class="lead reveal d2">Open to Full Stack Developer roles. Availability: 2 months' notice period.</p>
+    <div class="cta-row reveal d3">
+     <a href="mailto:akhilnarayanoju1@gmail.com" class="btn btn-primary magnetic">Email me <span aria-hidden="true">→</span></a>
+     <div class="socials">
+      <a class="soc magnetic" href="mailto:akhilnarayanoju1@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1 2.2V17h16V7.2l-8 5.3z"/></svg></a>
+      <a class="soc magnetic" href="https://github.com/akhilnarayanoju" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 16 16"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
+      <a class="soc magnetic" href="https://linkedin.com/in/akhilnarayanoju" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">in</a>
+     </div>
+    </div>
+    <div class="contact-line reveal d3">
+     <a href="mailto:akhilnarayanoju1@gmail.com">akhilnarayanoju1@gmail.com</a>
+     <a href="tel:+919550820928">+91-9550820928</a>
+     <span>Hyderabad, Telangana, India</span>
+    </div>
+   </section>
+  </main>
+
+  <footer class="foot">
+   <a href="#top" class="brand"><span class="mark">AN</span><span>Akhil Narayanoju</span></a>
+   <span>© 2026 · Full Stack Developer</span>
+  </footer>
+
+  <script src="script.js"></script>
+ </body>
 </html>
